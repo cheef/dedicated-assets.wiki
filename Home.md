@@ -9,6 +9,8 @@
 * different ways how to get assets
 * easy to use from the box
 
-### [[Design architecture]]
+### Design architecture
+
+I suppose it should be a service which compile assets and a client.
 
 ### [[Implement gem]]
