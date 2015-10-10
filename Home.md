@@ -10,8 +10,13 @@
 
 ## First iteration
 
-1) gem
-2) server compile asset
-3) server request asset source through http
+1. gem
+1. server compile asset
+1. server request asset source through http
+
+![](https://cloud.githubusercontent.com/assets/27950/10411902/6747dc00-6f7d-11e5-9548-a5de70aee6a7.png)
+
+
+
 
 
