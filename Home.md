@@ -1,5 +1,4 @@
-##  Development stages
-### Requirements
+## Requirements
 
 * preprocess assets compilation
 * support CDN
@@ -9,8 +8,10 @@
 * different ways how to get assets
 * easy to use from the box
 
-### Design architecture
+## First iteration
 
-I suppose it should be a service which compile assets and a client.
+1) gem
+2) server compile asset
+3) server request asset source through http
 
-### [[Implement gem]]
+
