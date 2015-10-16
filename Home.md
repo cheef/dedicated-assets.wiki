@@ -8,7 +8,7 @@
 * different ways how to get assets
 * easy to use from the box
 
-## First iteration
+## [Stage #1: Gem, demo sevices](https://github.com/cheef/dedicated-assets/milestones/Stage%20%231:%20Gem,%20demo%20services)
 
 1. gem
 1. server compile asset
